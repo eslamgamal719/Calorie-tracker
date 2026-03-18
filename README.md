@@ -164,9 +164,3 @@ npm run start:client
 The client dev server runs at **`http://localhost:5173`** (Vite).
 
 > **Note:** The app requires the backend server running on port `3000` for API calls. Use `npm start` to launch both together.
-
----
-
-## 📝 License
-
-ISC
